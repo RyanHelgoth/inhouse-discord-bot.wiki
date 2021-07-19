@@ -1,3 +1,3 @@
-Welcome to the inhouse-discord-bot wiki!
+Welcome to the Inhouse Bot wiki!
 
 - To see ideas for potential new features check out the [Ideas page](https://github.com/RyanHelgoth/inhouse-discord-bot/wiki/Ideas).
