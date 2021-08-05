@@ -1,2 +1,3 @@
 - Maybe add slash command support in the future.
 - Maybe add support for games with more than 2 teams.
+- Add commands to show currently set voice channels.
